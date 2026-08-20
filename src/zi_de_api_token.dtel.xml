@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZI_DE_API_TOKEN</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>CBO_TEXT64</DOMNAME>
+    <HEADLEN>55</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>20</SCRLEN2>
+    <SCRLEN3>40</SCRLEN3>
+    <DDTEXT>API Token (Auth Token)</DDTEXT>
+    <REPTEXT>API Token (Auth Token)</REPTEXT>
+    <SCRTEXT_S>API Token</SCRTEXT_S>
+    <SCRTEXT_M>API Token</SCRTEXT_M>
+    <SCRTEXT_L>API Token (Auth Token)</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>F</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>API Token (Auth Token)</DDTEXT>
+     <REPTEXT>API Token (Auth Token)</REPTEXT>
+     <SCRTEXT_S>API Token</SCRTEXT_S>
+     <SCRTEXT_M>API Token</SCRTEXT_M>
+     <SCRTEXT_L>API Token (Auth Token)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>API Token (Auth Token)</DDTEXT>
+     <REPTEXT>API Token (Auth Token)</REPTEXT>
+     <SCRTEXT_S>API Token</SCRTEXT_S>
+     <SCRTEXT_M>API Token</SCRTEXT_M>
+     <SCRTEXT_L>API Token (Auth Token)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>API Token (Auth Token)</DDTEXT>
+     <REPTEXT>API Token (Auth Token)</REPTEXT>
+     <SCRTEXT_S>API Token</SCRTEXT_S>
+     <SCRTEXT_M>API Token</SCRTEXT_M>
+     <SCRTEXT_L>API Token (Auth Token)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>API Token (Auth Token)</DDTEXT>
+     <REPTEXT>API Token (Auth Token)</REPTEXT>
+     <SCRTEXT_S>API Token</SCRTEXT_S>
+     <SCRTEXT_M>API Token</SCRTEXT_M>
+     <SCRTEXT_L>API Token (Auth Token)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>API Token (Auth Token)</DDTEXT>
+     <REPTEXT>API Token (Auth Token)</REPTEXT>
+     <SCRTEXT_S>API Token</SCRTEXT_S>
+     <SCRTEXT_M>API Token</SCRTEXT_M>
+     <SCRTEXT_L>API Token (Auth Token)</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

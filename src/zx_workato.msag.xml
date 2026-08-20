@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZX_WORKATO</ARBGB>
+    <MASTERLANG>E</MASTERLANG>
+    <STEXT>SAP to Concur via Workato API</STEXT>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZX_WORKATO</ARBGB>
+     <MSGNR>000</MSGNR>
+     <TEXT>*** API from S/4 to Workato ***</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZX_WORKATO</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>RFC destination &amp;1 not found</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZX_WORKATO</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>Sales Document &amp;1 not found</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZX_WORKATO</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>Error generating Workato message for document &amp;1</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZX_WORKATO</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>Error creating HTTP REST client for WORKATO API</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZX_WORKATO</ARBGB>
+     <MSGNR>005</MSGNR>
+     <TEXT>Posting of Workato message failed (REST POST exception)</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZX_WORKATO</ARBGB>
+     <MSGNR>006</MSGNR>
+     <TEXT>No response entity after Workato message post</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZX_WORKATO</ARBGB>
+     <MSGNR>007</MSGNR>
+     <TEXT>Error sending Workato message (HTTP status &amp;2)</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZX_WORKATO</ARBGB>
+     <MSGNR>008</MSGNR>
+     <TEXT>Response: &amp;1</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZX_WORKATO</ARBGB>
+     <MSGNR>009</MSGNR>
+     <TEXT>Workato message successfully sent</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZX_WORKATO</ARBGB>
+     <MSGNR>010</MSGNR>
+     <TEXT>API token could not be determined (Interface ID &apos;&amp;1&apos;)</TEXT>
+    </T100>
+   </T100>
+  </asx:values>
+ </asx:abap>
+</abapGit>

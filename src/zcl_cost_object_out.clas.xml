@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_CLAS" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <VSEOCLASS>
+    <CLSNAME>ZCL_COST_OBJECT_OUT</CLSNAME>
+    <LANGU>E</LANGU>
+    <DESCRIPT>Cost object data - outbound</DESCRIPT>
+    <STATE>1</STATE>
+    <CLSCCINCL>X</CLSCCINCL>
+    <FIXPT>X</FIXPT>
+    <UNICODE>X</UNICODE>
+   </VSEOCLASS>
+   <DESCRIPTIONS>
+    <SEOCOMPOTX>
+     <CMPNAME>MC_EN</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Language Key</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>MC_LOGOBJECT</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Object of the log</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>MC_LOGSUBOJBECT</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Subobject of the log</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>MC_URI_ID</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>URI ID</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>MC_WKATO</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Interface ID</DESCRIPT>
+    </SEOCOMPOTX>
+   </DESCRIPTIONS>
+   <DESCRIPTIONS_SUB>
+    <SEOSUBCOTX>
+     <CMPNAME>_GET_TVARVC_RANGE</CMPNAME>
+     <SCONAME>NAME</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>ABAP: Name of Variant Variable</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>_SET_DATA_OUT</CMPNAME>
+     <SCONAME>STATUS_START</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Object status</DESCRIPT>
+    </SEOSUBCOTX>
+   </DESCRIPTIONS_SUB>
+  </asx:values>
+ </asx:abap>
+</abapGit>

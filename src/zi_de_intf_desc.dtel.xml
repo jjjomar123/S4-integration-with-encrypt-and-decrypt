@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZI_DE_INTF_DESC</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>TEXT25</DOMNAME>
+    <HEADLEN>50</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>20</SCRLEN2>
+    <SCRLEN3>40</SCRLEN3>
+    <DDTEXT>Interface Description</DDTEXT>
+    <REPTEXT>Interface Description</REPTEXT>
+    <SCRTEXT_S>Descrip.</SCRTEXT_S>
+    <SCRTEXT_M>Description</SCRTEXT_M>
+    <SCRTEXT_L>Interface Description</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>F</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Interface Description</DDTEXT>
+     <REPTEXT>Interface Description</REPTEXT>
+     <SCRTEXT_S>Descrip.</SCRTEXT_S>
+     <SCRTEXT_M>Description</SCRTEXT_M>
+     <SCRTEXT_L>Interface Description</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Interface Description</DDTEXT>
+     <REPTEXT>Interface Description</REPTEXT>
+     <SCRTEXT_S>Descrip.</SCRTEXT_S>
+     <SCRTEXT_M>Description</SCRTEXT_M>
+     <SCRTEXT_L>Interface Description</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Interface Description</DDTEXT>
+     <REPTEXT>Interface Description</REPTEXT>
+     <SCRTEXT_S>Descrip.</SCRTEXT_S>
+     <SCRTEXT_M>Description</SCRTEXT_M>
+     <SCRTEXT_L>Interface Description</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Interface Description</DDTEXT>
+     <REPTEXT>Interface Description</REPTEXT>
+     <SCRTEXT_S>Descrip.</SCRTEXT_S>
+     <SCRTEXT_M>Description</SCRTEXT_M>
+     <SCRTEXT_L>Interface Description</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Interface Description</DDTEXT>
+     <REPTEXT>Interface Description</REPTEXT>
+     <SCRTEXT_S>Descrip.</SCRTEXT_S>
+     <SCRTEXT_M>Description</SCRTEXT_M>
+     <SCRTEXT_L>Interface Description</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>
